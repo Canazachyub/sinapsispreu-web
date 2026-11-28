@@ -123,7 +123,7 @@ function textoPedido(p: { pedido?: string; nombre?: string }): string {
     ? ultimoPedido.items.map((i) => `• ${i.cantidad} × ${i.nombre}${i.opcion ? ' (' + i.opcion + ')' : ''} — ${soles(i.subtotal)}`).join('\n')
     : ls.map((l) => { const pr = catalogo.find((x) => x.id === l.id)!; return `• ${l.cantidad} × ${pr.nombre}${l.opcion ? ' (' + l.opcion + ')' : ''} — ${soles(pr.precio * l.cantidad)}`; }).join('\n');
   const total = ultimoPedido ? ultimoPedido.total : carrito.resumen(catalogo).total;
-  return `Hola Sinapsis, ${p.pedido ? `hice el pedido *${p.pedido}*` : 'quiero hacer este pedido'}${p.nombre ? ` (a nombre de ${p.nombre})` : ''}:\n${det}\n*Total: ${soles(total)}*\n¿Me pasan los datos para pagar con Yape o Plin?`;
+  return `Hola Sinapsis, ${p.pedido ? `hice el pedido *${p.pedido}*` : 'quiero hacer este pedido'}${p.nombre ? ` (a nombre de ${p.nombre})` : ''}:\n${det}\n*Total: ${soles(total)}*\n${PAGO.numero ? `Pago por Yape/Plin al ${PAGO.numero} y te envío la captura.` : '¿Me pasan los datos para pagar con Yape o Plin?'}`;
 }
 
 function pintarCajon(): void {
