@@ -47,8 +47,8 @@ const IMAGENES: Record<string, string> = {
   'examenes-cepreuna': '/img/prod/examenes-cepreuna.webp',
 };
 const POR_CATEGORIA: Record<string, string> = {
-  libros: '/img/prod_libro.webp', cepre: '/img/prod_pack.webp', simulacros: '/img/prod_examenes.webp', examenes: '/img/prod_examenes.webp',
+  libros: '/img/prod/libro-tipo-unap.webp', cepre: '/img/prod/pack-cepreuna.webp', simulacros: '/img/prod/simulacro-unap.webp', examenes: '/img/prod/examenes-general.webp',
 };
-export const imagenDe = (p: Producto): string => IMAGENES[p.id] ?? POR_CATEGORIA[p.categoria] ?? '/img/prod_libro.webp';
+export const imagenDe = (p: Producto): string => IMAGENES[p.id] ?? POR_CATEGORIA[p.categoria] ?? '/img/prod/libro-tipo-unap.webp';
 
 export const soles = (n: number): string => 'S/ ' + n.toFixed(2);
