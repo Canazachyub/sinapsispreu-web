@@ -7,8 +7,8 @@ export const WHATSAPP_SECUNDARIO = '51915244997';
  * le pasaremos los datos de pago por WhatsApp (nunca se publica un número sin confirmar).
  */
 export const PAGO = {
-  numero: '',
-  titular: '',
+  numero: '989 855 026',
+  titular: 'YUBERT* CAN*',
 };
 
 export const SIMULACROS_URL = 'https://simulacros.sinapsispreu.com/';
