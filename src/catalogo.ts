@@ -21,6 +21,7 @@ export const CATEGORIAS: { id: string; nombre: string }[] = [
 ];
 
 export const CATALOGO_RESPALDO: Producto[] = [
+  { id: 'plataforma-una-mes', nombre: 'Plataforma UNA Puno · Plan mensual', descripcion: 'Simulacros ILIMITADOS con tu nota sobre 3 000 y banqueo UNA por tema, con clave y solución, durante 30 días. Para General, 1.ª Oportunidad, CEPREUNA y Extraordinario.', precio: 30, categoria: 'simulacros', etiqueta: 'Ilimitado 30 días' },
   { id: 'libro-tipo-unap', nombre: 'Libro Tipo UNAP', descripcion: 'Preguntas de admisión de los 18 cursos ordenadas por tema. Ediciones Ciencias, Matemáticas y Letras. Incluye Quizizz de todas las preguntas.', precio: 29.9, categoria: 'libros', etiqueta: 'Incluye Quizizz' },
   { id: 'pack-cepreuna', nombre: 'Pack CEPREUNA', descripcion: 'Solucionarios, Quizizz, simulacros y clases grabadas del ciclo, de la semana 1 a la 16.', precio: 50, categoria: 'cepre', etiqueta: 'Semanas 1–16' },
   { id: 'simulacro-unap', nombre: 'Simulacro UNAP físico / virtual', descripcion: 'Examen simulacro calificado según el prospecto de admisión, para Ingenierías, Biomédicas y Sociales.', precio: 10, categoria: 'simulacros', etiqueta: '' },
@@ -38,6 +39,7 @@ export const OPCIONES: Record<string, string[]> = {
 
 /** Imagen por producto (mockups). Si no hay, se usa una imagen genérica de la categoría. */
 const IMAGENES: Record<string, string> = {
+  'plataforma-una-mes': '/img/prod/plataforma-una-mes.webp',
   'libro-tipo-unap': '/img/prod/libro-tipo-unap.webp',
   'pack-cepreuna': '/img/prod/pack-cepreuna.webp',
   'simulacro-unap': '/img/prod/simulacro-unap.webp',

@@ -18,6 +18,7 @@ export const FECHA_PRIMERA_OPORTUNIDAD = '2027-01-16T08:00:00-05:00';
 
 export const AVISOS_CINTA = [
   'Simulacros online activos',
+  'Plan UNA Puno S/ 30 al mes: simulacros ilimitados + banqueo',
   'Tu 1.er simulacro es gratis',
   'Nota oficial de 7 universidades',
   'Libro Tipo UNAP S/ 29.90',
